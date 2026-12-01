@@ -1,5 +1,22 @@
 [
   {
+    "databaseSchemaVersion": "38.2.13",
+    "product": "dxp",
+    "productGroupVersion": "2026.q1",
+    "productMajorVersion": "DXP 2026.Q1 LTS",
+    "productVersion": "DXP 2026.Q1.15 LTS",
+    "promoted": "true",
+    "releaseKey": "dxp-2026.q1.15-lts",
+    "tags": [
+      "jakarta",
+      "recommended",
+      "supported",
+      "testBom"
+    ],
+    "targetPlatformVersion": "2026.q1.15",
+    "url": "https://releases-cdn.liferay.com/dxp/2026.q1.15-lts"
+  },
+  {
     "databaseSchemaVersion": "39.2.1",
     "product": "dxp",
     "productGroupVersion": "2026.q4",
@@ -83,11 +100,10 @@
     "productGroupVersion": "2026.q1",
     "productMajorVersion": "DXP 2026.Q1 LTS",
     "productVersion": "DXP 2026.Q1.14 LTS",
-    "promoted": "true",
+    "promoted": "false",
     "releaseKey": "dxp-2026.q1.14-lts",
     "tags": [
       "jakarta",
-      "recommended",
       "supported",
       "testBom"
     ],
@@ -905,7 +921,6 @@
     "releaseKey": "dxp-2025.q4.12",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.12",
@@ -921,7 +936,6 @@
     "releaseKey": "dxp-2025.q4.11",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.11",
@@ -952,7 +966,6 @@
     "releaseKey": "dxp-2025.q4.10",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.10",
@@ -968,7 +981,6 @@
     "releaseKey": "dxp-2025.q4.9",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.9",
@@ -984,7 +996,6 @@
     "releaseKey": "dxp-2025.q4.8",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.8",
@@ -1015,7 +1026,6 @@
     "releaseKey": "dxp-2025.q4.7",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.7",
@@ -1031,7 +1041,6 @@
     "releaseKey": "dxp-2025.q4.6",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.6",
@@ -1047,7 +1056,6 @@
     "releaseKey": "dxp-2025.q4.5",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.5",
@@ -1063,7 +1071,6 @@
     "releaseKey": "dxp-2025.q4.4",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.4",
@@ -1094,7 +1101,6 @@
     "releaseKey": "dxp-2025.q4.3",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.3",
@@ -1125,7 +1131,6 @@
     "releaseKey": "dxp-2025.q4.2",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.2",
@@ -1141,7 +1146,6 @@
     "releaseKey": "dxp-2025.q4.1",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.1",
@@ -1172,7 +1176,6 @@
     "releaseKey": "dxp-2025.q4.0",
     "tags": [
       "jakarta",
-      "supported",
       "testBom"
     ],
     "targetPlatformVersion": "2025.q4.0",
