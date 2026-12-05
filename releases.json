@@ -1,5 +1,21 @@
 [
   {
+    "databaseSchemaVersion": "39.2.1",
+    "product": "dxp",
+    "productGroupVersion": "2026.q4",
+    "productMajorVersion": "DXP 2026.Q4",
+    "productVersion": "DXP 2026.Q4.2",
+    "promoted": "true",
+    "releaseKey": "dxp-2026.q4.2",
+    "tags": [
+      "jakarta",
+      "supported",
+      "testBom"
+    ],
+    "targetPlatformVersion": "2026.q4.2",
+    "url": "https://releases-cdn.liferay.com/dxp/2026.q4.2"
+  },
+  {
     "databaseSchemaVersion": "38.2.13",
     "product": "dxp",
     "productGroupVersion": "2026.q1",
@@ -22,7 +38,7 @@
     "productGroupVersion": "2026.q4",
     "productMajorVersion": "DXP 2026.Q4",
     "productVersion": "DXP 2026.Q4.1",
-    "promoted": "true",
+    "promoted": "false",
     "releaseKey": "dxp-2026.q4.1",
     "tags": [
       "jakarta",
