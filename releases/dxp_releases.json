@@ -1,6 +1,29 @@
 [
  {
   "product": "dxp",
+  "productGroupVersion": "2026.q4",
+  "productVersion": "DXP 2026.Q4.2",
+  "promoted": "true",
+  "releaseKey": "dxp-2026.q4.2",
+  "targetPlatformVersion": "2026.q4.2",
+  "url": "https://releases-cdn.liferay.com/dxp/2026.q4.2",
+  "releaseProperties": {
+   "url": "https://releases-cdn.liferay.com/dxp/2026.q4.2/release.properties",
+   "appServerTomcatVersion": "10.1.61",
+   "buildTimestamp": "1796420027",
+   "bundleChecksumSha512": "5407f244d61a38d65fc74ca2c52dc2887a5a597e513ad4830018e0664e74c04a7dbd904b76e6aa7cd76291896bb8bfa097662ff6048bdf52032bbd8322c0b631",
+   "bundleURL": "https://releases-cdn.liferay.com/dxp/2026.q4.2/liferay-dxp-tomcat-2026.q4.2-1796420027.7z",
+   "gitHashLiferayDocker": "576356d9706895543475ca479721448c5bd261a3",
+   "gitHashLiferayPortalEE": "e923bd2af1b4e67080c8f6b008e408706d3a4f0d",
+   "liferayDockerImage": "liferay/dxp:2026.q4.2",
+   "liferayDockerTags": "2026.q4.2",
+   "liferayProductVersion": "DXP 2026.Q4.2",
+   "releaseDate": "",
+   "targetPlatformVersion": "2026.q4.2"
+  }
+ },
+ {
+  "product": "dxp",
   "productGroupVersion": "2026.q1",
   "productVersion": "DXP 2026.Q1.15 LTS",
   "promoted": "true",
@@ -26,7 +49,7 @@
   "product": "dxp",
   "productGroupVersion": "2026.q4",
   "productVersion": "DXP 2026.Q4.1",
-  "promoted": "true",
+  "promoted": "false",
   "releaseKey": "dxp-2026.q4.1",
   "targetPlatformVersion": "2026.q4.1",
   "url": "https://releases-cdn.liferay.com/dxp/2026.q4.1",
