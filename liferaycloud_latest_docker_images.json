@@ -1,36 +1,36 @@
 [
 	{
 		"creator": 8198517,
-		"id": 1415142368,
+		"id": 1440776670,
 		"images": [
 			{
 				"architecture": "amd64",
 				"features": "",
 				"variant": null,
-				"digest": "sha256:154cd8face49968ceffc18bdbe47047112ca704da67690594b731af3a3a09fcb",
+				"digest": "sha256:1392712f2e06404e82a9e1d859fea75cd34d55331754ed4efe9e798155a07319",
 				"os": "linux",
 				"os_features": "",
 				"os_version": null,
-				"size": 421834424,
+				"size": 422756113,
 				"status": "active",
-				"last_pulled": "2026-12-08T08:47:05.816394893Z",
-				"last_pushed": "2026-11-22T05:04:38.486738159Z"
+				"last_pulled": "2026-12-09T09:19:23.878541537Z",
+				"last_pushed": "2026-12-08T14:46:27.039216698Z"
 			}
 		],
-		"last_updated": "2026-11-22T05:22:31.064161Z",
+		"last_updated": "2026-12-08T15:37:39.246061Z",
 		"last_updater": 8198517,
 		"last_updater_username": "ciliferaycloud",
-		"name": "5.43.1",
+		"name": "5.44.0",
 		"repository": 7077464,
-		"full_size": 421834424,
+		"full_size": 422756113,
 		"v2": true,
 		"tag_status": "active",
-		"tag_last_pulled": "2026-12-08T08:47:05.816394893Z",
-		"tag_last_pushed": "2026-11-22T05:22:31.064161Z",
+		"tag_last_pulled": "2026-12-09T09:19:23.878541537Z",
+		"tag_last_pushed": "2026-12-08T15:37:39.246061Z",
 		"media_type": "application/vnd.docker.container.image.v1+json",
 		"content_type": "image",
-		"digest": "sha256:154cd8face49968ceffc18bdbe47047112ca704da67690594b731af3a3a09fcb",
-		"latest_docker_image": "liferaycloud/backup:5.43.1"
+		"digest": "sha256:1392712f2e06404e82a9e1d859fea75cd34d55331754ed4efe9e798155a07319",
+		"latest_docker_image": "liferaycloud/backup:5.44.0"
 	},
 	null,
 	{
@@ -47,7 +47,7 @@
 				"os_version": null,
 				"size": 72419425,
 				"status": "active",
-				"last_pulled": "2026-12-08T10:20:20.582140877Z",
+				"last_pulled": "2026-12-09T09:58:15.734076805Z",
 				"last_pushed": "2026-10-28T18:19:36.178712721Z"
 			}
 		],
@@ -59,7 +59,7 @@
 		"full_size": 72419425,
 		"v2": true,
 		"tag_status": "active",
-		"tag_last_pulled": "2026-12-08T10:20:20.582140877Z",
+		"tag_last_pulled": "2026-12-09T09:58:15.734076805Z",
 		"tag_last_pushed": "2026-10-28T22:18:10.394213Z",
 		"media_type": "application/vnd.docker.container.image.v1+json",
 		"content_type": "image",
@@ -113,7 +113,7 @@
 				"os_version": null,
 				"size": 764070661,
 				"status": "active",
-				"last_pulled": "2026-12-08T08:49:43.854480016Z",
+				"last_pulled": "2026-12-08T19:44:02.219115209Z",
 				"last_pushed": "2026-11-23T20:42:46.606474271Z"
 			}
 		],
@@ -125,7 +125,7 @@
 		"full_size": 764070661,
 		"v2": true,
 		"tag_status": "active",
-		"tag_last_pulled": "2026-12-08T08:49:43.854480016Z",
+		"tag_last_pulled": "2026-12-08T19:44:02.219115209Z",
 		"tag_last_pushed": "2026-11-23T20:44:13.345564Z",
 		"media_type": "application/vnd.docker.container.image.v1+json",
 		"content_type": "image",
@@ -146,7 +146,7 @@
 				"os_version": null,
 				"size": 268347972,
 				"status": "active",
-				"last_pulled": "2026-12-08T09:14:58.72575096Z",
+				"last_pulled": "2026-12-09T10:16:44.731963228Z",
 				"last_pushed": "2026-11-19T16:05:17.016842403Z"
 			}
 		],
@@ -158,7 +158,7 @@
 		"full_size": 268347972,
 		"v2": true,
 		"tag_status": "active",
-		"tag_last_pulled": "2026-12-08T09:14:58.72575096Z",
+		"tag_last_pulled": "2026-12-09T10:16:44.731963228Z",
 		"tag_last_pushed": "2026-11-19T16:29:03.000086Z",
 		"media_type": "application/vnd.docker.container.image.v1+json",
 		"content_type": "image",
