@@ -13,7 +13,7 @@
 				"os_version": null,
 				"size": 422756113,
 				"status": "active",
-				"last_pulled": "2026-12-25T22:04:18.651672803Z",
+				"last_pulled": "2026-12-26T10:57:36.754756692Z",
 				"last_pushed": "2026-12-08T14:46:27.039216698Z"
 			}
 		],
@@ -25,7 +25,7 @@
 		"full_size": 422756113,
 		"v2": true,
 		"tag_status": "active",
-		"tag_last_pulled": "2026-12-25T22:04:18.651672803Z",
+		"tag_last_pulled": "2026-12-26T10:57:36.754756692Z",
 		"tag_last_pushed": "2026-12-08T15:37:39.246061Z",
 		"media_type": "application/vnd.docker.container.image.v1+json",
 		"content_type": "image",
@@ -146,7 +146,7 @@
 				"os_version": null,
 				"size": 268347972,
 				"status": "active",
-				"last_pulled": "2026-12-26T05:02:22.734614563Z",
+				"last_pulled": "2026-12-26T18:33:20.420338927Z",
 				"last_pushed": "2026-11-19T16:05:17.016842403Z"
 			}
 		],
@@ -158,7 +158,7 @@
 		"full_size": 268347972,
 		"v2": true,
 		"tag_status": "active",
-		"tag_last_pulled": "2026-12-26T05:02:22.734614563Z",
+		"tag_last_pulled": "2026-12-26T18:33:20.420338927Z",
 		"tag_last_pushed": "2026-11-19T16:29:03.000086Z",
 		"media_type": "application/vnd.docker.container.image.v1+json",
 		"content_type": "image",
